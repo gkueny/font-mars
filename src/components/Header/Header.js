@@ -77,7 +77,7 @@ const Header = ({ lang = "fr" }) => {
               to={`/${lang === "en" ? "en/" : ""}picnic`}
               className="block m-4 text-center lg:inline-block text-gray-800 hover:font-semibold"
             >
-              {lang === "fr" ? "Pique-nique 2026" : "Picnic 2026"}
+              {lang === "fr" ? "Pique-nique 2027" : "Picnic 2027"}
             </Link>
             <Link
               to={`/${lang === "en" ? "en/" : ""}nous-contacter`}
